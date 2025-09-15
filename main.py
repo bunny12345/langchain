@@ -44,7 +44,7 @@ chain = agent_executor | extract_output | parse_output
 def main():
     result = chain.invoke(
         input={
-            "input": "search for 3 job postings for an ai engineer using langchain in the dublin area on linkedin and list their details",
+            "input": "get the information of latest news of stock updateds for IONQ monitoter and what is news happened last 1hour back and analyse it and tell me if it going to increase or decreace the stock value",
         }
     )
     print(result)
